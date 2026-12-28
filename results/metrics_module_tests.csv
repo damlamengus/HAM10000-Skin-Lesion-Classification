@@ -1,0 +1,11 @@
+Test,Passed
+Accuracy,True
+Macro F1,True
+Balanced Accuracy,True
+Melanoma ROC-AUC,True
+Melanoma Sensitivity,True
+Melanoma Specificity,True
+Brier Score,True
+Temperature Scaling,True
+Youden Threshold,True
+Decision Curve Analysis,True
