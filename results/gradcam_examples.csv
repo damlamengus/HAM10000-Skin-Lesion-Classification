@@ -1,0 +1,11 @@
+Image ID,Lesion ID,Group,True Class,Predicted Class,Calibrated Probability,Correct,GradCAM File
+ISIC_0025744,HAM_0006453,Correct Melanoma,mel,mel,0.49635764956474304,True,01_ISIC_0025744_gradcam.png
+ISIC_0026086,HAM_0005403,Correct Melanoma,mel,mel,0.904617428779602,True,02_ISIC_0026086_gradcam.png
+ISIC_0034046,HAM_0000179,Correct Melanoma,mel,mel,0.8625856041908264,True,03_ISIC_0034046_gradcam.png
+ISIC_0033526,HAM_0003439,Incorrect Melanoma,mel,nv,0.5253161787986755,False,04_ISIC_0033526_gradcam.png
+ISIC_0034064,HAM_0002235,Incorrect Melanoma,mel,nv,0.8817743062973022,False,05_ISIC_0034064_gradcam.png
+ISIC_0031545,HAM_0007229,Incorrect Melanoma,mel,nv,0.5934143662452698,False,06_ISIC_0031545_gradcam.png
+ISIC_0027695,HAM_0005445,Correct Other,nv,nv,0.9889962673187256,True,07_ISIC_0027695_gradcam.png
+ISIC_0024949,HAM_0005669,Correct Other,bcc,bcc,0.9584437012672424,True,08_ISIC_0024949_gradcam.png
+ISIC_0029836,HAM_0007571,Incorrect Other,bkl,bcc,0.44907864928245544,False,09_ISIC_0029836_gradcam.png
+ISIC_0026905,HAM_0006180,Incorrect Other,akiec,df,0.7922058701515198,False,10_ISIC_0026905_gradcam.png
