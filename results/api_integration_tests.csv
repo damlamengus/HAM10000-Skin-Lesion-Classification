@@ -1,0 +1,19 @@
+Test,Expected,Actual,Passed
+Root Endpoint,200,200,True
+Health Endpoint,200,200,True
+Model Loaded,True,True,True
+Prediction Endpoint,200,200,True
+Class Count,7,7,True
+Class Names,"['akiec', 'bcc', 'bkl', 'df', 'mel', 'nv', 'vasc']","['akiec', 'bcc', 'bkl', 'df', 'mel', 'nv', 'vasc']",True
+Probability Sum,1.0,1.0,True
+Top Class Consistency,mel,mel,True
+Notebook API Probability Consistency,Difference < 0.001,5.960464477539063e-08,True
+Melanoma Threshold,True,True,True
+GradCAM Format,PNG,PNG,True
+GradCAM Dimensions,"(224, 224)","(224, 224)",True
+Invalid Image,400,400,True
+Unsupported File,415,415,True
+Empty File,400,400,True
+Missing File,422,422,True
+Maximum File Size,413,413,True
+Swagger Documentation,200,200,True

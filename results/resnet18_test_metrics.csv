@@ -1,0 +1,2 @@
+Model,Accuracy,Balanced Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Melanoma Sensitivity,Melanoma Specificity,Melanoma TP,Melanoma FN,Melanoma FP,Melanoma TN,Evaluation Time (sec)
+ResNet-18,0.8129161118508655,0.7160517076073057,0.6928897114707776,0.7160517076073057,0.7019760135994046,0.8164607249977944,0.688622754491018,0.9288389513108615,115,52,95,1240,6.502655982971191

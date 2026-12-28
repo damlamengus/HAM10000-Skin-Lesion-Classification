@@ -1,0 +1,3 @@
+Split_Method,Train_Images,Validation_Images,Overlapping_Lesions,Leaked_Validation_Images,Validation_Lesion_Leakage_Percent,Validation_Image_Leakage_Percent
+Lesion-Based Split,6981,1532,0,0,0.0,0.0
+Random Image Split,6981,1532,551,594,38.397212543554005,38.77284595300261

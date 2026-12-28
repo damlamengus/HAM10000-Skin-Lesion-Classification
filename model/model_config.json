@@ -1,0 +1,53 @@
+{
+    "model_name": "ResNet-18",
+    "model_version": "1.0.0",
+    "dataset": "HAM10000",
+    "architecture": "resnet18",
+    "num_classes": 7,
+    "class_names": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+    ],
+    "class_to_idx": {
+        "akiec": 0,
+        "bcc": 1,
+        "bkl": 2,
+        "df": 3,
+        "mel": 4,
+        "nv": 5,
+        "vasc": 6
+    },
+    "class_descriptions": {
+        "akiec": "Actinic keratoses and intraepithelial carcinoma",
+        "bcc": "Basal cell carcinoma",
+        "bkl": "Benign keratosis-like lesions",
+        "df": "Dermatofibroma",
+        "mel": "Melanoma",
+        "nv": "Melanocytic nevi",
+        "vasc": "Vascular lesions"
+    },
+    "image_size": 224,
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "dropout": 0.3,
+    "best_epoch": 19,
+    "temperature": 1.7629219054443814,
+    "melanoma_threshold": 0.14847207069396973,
+    "weights_file": "resnet18_weights.pth",
+    "weights_sha256": "d8607605443d15530c5e644032e806a119e2b3f79b7a1fba67fdd4fff63ca46c",
+    "intended_use": "Research and education only",
+    "disclaimer": "This model is not a diagnostic tool. It is intended for research and education only."
+}

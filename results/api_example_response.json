@@ -1,0 +1,31 @@
+{
+    "model": "ResNet-18",
+    "model_version": "1.0.0",
+    "predicted_class": "mel",
+    "predicted_class_description": "Melanoma",
+    "confidence": 0.904617428779602,
+    "class_probabilities": {
+        "akiec": 0.0003671279700938612,
+        "bcc": 0.001218614517711103,
+        "bkl": 0.06760366261005402,
+        "df": 0.00023992716160137206,
+        "mel": 0.904617428779602,
+        "nv": 0.025545664131641388,
+        "vasc": 0.0004076070908922702
+    },
+    "melanoma_probability": 0.904617428779602,
+    "melanoma_threshold": 0.14847207069396973,
+    "melanoma_threshold_exceeded": true,
+    "calibration": {
+        "method": "Temperature Scaling",
+        "temperature": 1.7629219054443814
+    },
+    "gradcam": {
+        "format": "png",
+        "encoding": "base64",
+        "target_class": "mel",
+        "image_base64": "<Base64 encoded PNG image>"
+    },
+    "inference_time_ms": 939.49,
+    "disclaimer": "This model is not a diagnostic tool. It is intended for research and education only."
+}

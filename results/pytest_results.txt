@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/drive/MyDrive/HAM10000_Project/deployment
+plugins: langsmith-0.17.0, anyio-4.16.0, platformdirs-4.15.1, typeguard-4.7.0
+collecting ... collected 16 items
+
+tests/test_api.py::test_root PASSED                                      [  6%]
+tests/test_api.py::test_health PASSED                                    [ 12%]
+tests/test_api.py::test_prediction PASSED                                [ 18%]
+tests/test_api.py::test_class_probabilities PASSED                       [ 25%]
+tests/test_api.py::test_top_class PASSED                                 [ 31%]
+tests/test_api.py::test_calibration PASSED                               [ 37%]
+tests/test_api.py::test_melanoma_threshold PASSED                        [ 43%]
+tests/test_api.py::test_gradcam PASSED                                   [ 50%]
+tests/test_api.py::test_disclaimer PASSED                                [ 56%]
+tests/test_api.py::test_inference_time PASSED                            [ 62%]
+tests/test_api.py::test_invalid_image PASSED                             [ 68%]
+tests/test_api.py::test_unsupported_file PASSED                          [ 75%]
+tests/test_api.py::test_empty_file PASSED                                [ 81%]
+tests/test_api.py::test_missing_file PASSED                              [ 87%]
+tests/test_api.py::test_large_file PASSED                                [ 93%]
+tests/test_api.py::test_swagger PASSED                                   [100%]
+
+============================== 16 passed in 9.36s ==============================
+
