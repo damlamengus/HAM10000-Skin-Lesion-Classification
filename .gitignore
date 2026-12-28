@@ -1,22 +1,32 @@
-
 # Veri setleri
 data/*
 !data/README.md
 
-# Model agirliklari
+# Model agirliklari ve egitim kayitlari
 *.pth
 *.pt
 *.h5
 *.keras
+*.ckpt
+*.joblib
+*.onnx
+*.safetensors
 
 # Python gecici dosyalari
 __pycache__/
 *.pyc
+*.pyo
 .ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Ortam dosyalari
 .env
+.env.*
+!.env.example
 .venv/
+venv/
 
 # LaTeX gecici dosyalari
 *.aux
@@ -24,6 +34,13 @@ __pycache__/
 *.out
 *.toc
 *.synctex.gz
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+
+# Gecici arsiv dosyalari
+*.zip
 
 # Sistem dosyalari
 .DS_Store

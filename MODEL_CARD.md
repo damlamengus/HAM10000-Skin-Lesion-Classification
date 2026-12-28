@@ -379,12 +379,34 @@ Colab CPU API environment.
 Latency values represent one example
 request rather than a systematic benchmark.
 
-Docker configuration and GitHub Actions
-workflow have been prepared.
+### Docker and Continuous Integration Verification
 
-Actual Docker build, container execution,
-remote model download and CI verification
-are pending.
+Docker deployment and GitHub Actions verification were successfully completed on December 28, 2026.
+
+| Verification | Result |
+|---|---|
+| Remote model download | Passed |
+| SHA256 weight verification | Passed |
+| Docker Compose validation | Passed |
+| Docker image build | Passed |
+| API container startup | Passed |
+| API health check | Passed |
+| Docker pytest tests | 16/16 passed |
+| Docker pytest execution time | 3.10 seconds |
+| Docker image build time | 91 seconds |
+| GitHub Actions total duration | 124 seconds |
+
+All automated tests passed successfully inside the Docker environment.
+
+The pytest execution produced 14 dependency deprecation warnings, with no test failures.
+
+GitHub Actions workflow: Docker Build and API Tests
+
+Workflow run: #1
+
+Commit: 44f97ca
+
+Model release: v1.0.0.
 
 ## 15. Ethical Considerations and Limitations
 
